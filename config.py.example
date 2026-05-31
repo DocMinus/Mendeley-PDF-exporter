@@ -1,0 +1,5 @@
+CLIENT_ID = "your_client_id"
+CLIENT_SECRET = "your_client_secret"
+PORT = 5041  # must match the redirect URL registered at dev.mendeley.com
+REDIRECT_URI = f"http://localhost:{PORT}/callback"
+DOWNLOAD_DIR = "./mendeley_pdfs"

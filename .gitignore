@@ -1,0 +1,5 @@
+config.py
+mendeley_pdfs/
+__pycache__/
+.venv/
+.DS_Store
