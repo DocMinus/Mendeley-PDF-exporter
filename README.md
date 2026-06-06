@@ -32,6 +32,24 @@ uv run mendeley_download.py
 A browser window will open for Mendeley login. After authorizing, the script fetches your library and
 downloads all PDFs into `./mendeley_pdfs/`. Already-downloaded files are skipped, so re-running is safe.
 
+## Optional - Inspecting downloaded PDFs
+
+`inspect_pdfs.py` scans `./mendeley_pdfs/` and classifies each PDF by content type, writing results to `pdf_inspection.json`.
+This might come in handy if you intend to furhter pdfs elsewhere.
+
+Each PDF is labelled as one of:
+- `text` — selectable text content (≥80% of pages)
+- `image` — scanned/image-only pages (≥80% of pages), not OCR'd
+- `mixed` — combination of text and image pages
+- `mendeley_wrapped` — PDF wrapped by Mendeley Desktop (detected via metadata or cover page)
+- `error` — could not be opened or is empty
+
+```bash
+uv run inspect_pdfs.py
+```
+
+Requires `pymupdf` (`fitz`). Add it to your environment with `uv add pymupdf`.
+
 ## Terms
 
 Each user must register their own Mendeley developer app and accept Mendeley's developer terms at
