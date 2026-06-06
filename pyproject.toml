@@ -1,5 +1,5 @@
 [project]
 name = "mendely-pdf-exporter"
-version = "0.1.0"
+version = "0.1.1"
 requires-python = ">=3.10"
-dependencies = ["requests", "flask"]
+dependencies = ["requests", "flask", "pymupdf"]
